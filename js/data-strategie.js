@@ -15,22 +15,47 @@ window.CE_STRATEGIE = {
       part: "Intro + Partie 1 : Approche comptable & financière",
       note: "CC1",
       weight: "Très fort (cas chiffré ~10-12 pts)",
-      included: "Modèle systémique, typologies (taille, secteur, finalité / prix économiquement significatif > 50 %, champ géo). Monnaie vs valeur vs richesse, flux-stock, Trésorerie vs Résultat, Valeur du patrimoine (VP), Bilan, Compte de résultat, crédit client/fournisseur, immobilisation, emprunt, amortissement linéaire, opérations d'inventaire (image juste et fidèle), affectation du résultat (DECO), coopératives/SCOP.",
-      excluded: "Cryptomonnaies, monnaies numériques et monnaies locales (hors programme)."
+      includedItems: [
+        "Modèle systémique et typologies (taille, secteur, finalité / prix économiquement significatif > 50 %, champ géographique).",
+        "Monnaie vs valeur vs richesse, flux-stock, Trésorerie vs Résultat, Valeur du patrimoine (VP).",
+        "Bilan, Compte de résultat, crédit client/fournisseur, immobilisation, emprunt, amortissement linéaire.",
+        "Opérations d'inventaire (image juste et fidèle), affectation du résultat (DECO), coopératives/SCOP."
+      ],
+      excludedItems: [
+        "Cryptomonnaies, monnaies numériques et monnaies locales (explicitement hors programme)."
+      ]
     },
     {
       part: "Partie 2 : Approche juridique, Fiscalité & Protection sociale",
       note: "CC1",
       weight: "Fort (~8-10 pts)",
-      included: "Personne physique vs morale, EI, Micro-entrepreneur (régime simplifié + salarié déguisé / lien de subordination plateformes), EURL, SASU, SARL, SA (37 000 €), SAS, SCOP & coopératives agricoles (1 homme = 1 voix, ristourne). Défaillances : cessation de paiement, redressement judiciaire, liquidation judiciaire, abus de biens sociaux. Fiscalité : IR (quotient familial + tranches), micro (71%/50%/34% + versement libératoire), IS (15 % jusqu'à 42 500 € sous conditions / 25 %, pertes reportables), mécanisme général TVA. Protection sociale (TNS vs assimilé salarié vs salarié).",
-      excluded: "SNC, Société à mission, Associations, EPIC, GIE. Procédures de prévention (mandat ad hoc, conciliation, sauvegarde). Franchise en base & régime réel TVA, CET, corrections fiscales complexes IS, optimisation fiscale des multinationales, formalités de création/fermeture."
+      includedItems: [
+        "Personne physique vs morale, EI, Micro-entrepreneur (régime simplifié + salarié déguisé / lien de subordination).",
+        "EURL, SASU, SARL, SA (37 000 €), SAS, SCOP & coopératives agricoles (1 homme = 1 voix, ristourne).",
+        "Défaillances : cessation de paiement, redressement judiciaire, liquidation judiciaire, abus de biens sociaux.",
+        "Fiscalité : IR (quotient familial + tranches), micro (71%/50%/34% + versement libératoire), IS (15 % jusqu'à 42 500 € sous conditions / 25 %, pertes reportables), mécanisme général TVA, TNS vs assimilé salarié."
+      ],
+      excludedItems: [
+        "SNC, Société à mission, Associations, EPIC, GIE.",
+        "Procédures de prévention (mandat ad hoc, conciliation, sauvegarde).",
+        "Franchise en base & régime réel TVA, CET, corrections fiscales complexes IS, optimisation fiscale des multinationales, formalités création/fermeture."
+      ]
     },
     {
       part: "Partie 3 : L'entreprise dans l'économie",
       note: "CC2 (2e note !)",
       weight: "100 % de la note CC2",
-      included: "Valeur ajoutée (VA = CA - CI, partage entre 5 acteurs, différence VA vs Résultat, VA client / valeur perçue). Marché & concurrence : prix/quantité d'équilibre, preneur vs faiseur de prix, chocs O/D, 5 conditions CPP (Walras), défaillances (asymétrie, externalités, biens collectifs), monopole, oligopole, cartel/entente, Stackelberg. Circuit économique : 6 secteurs institutionnels, flux réels/monétaires, PIB réel & limites, inflation/désinflation/déflation, pouvoir d'achat, chômage BIT, balance commerciale, Carré magique de Kaldor.",
-      excluded: "Valeur ajoutée d'une filière (pas au programme 2025-2026). Politiques économiques (2.4 : budgétaire, monétaire, protectionnisme/libre-échange). Stratégies & diagnostic stratégique (1.2.C & Section 4 : concurrence monopolistique, 5 forces de Porter, stratégies génériques, cas Nokia/BIC/Renault-Nissan) — reportés à janvier."
+      includedItems: [
+        "Valeur ajoutée (VA = CA − CI, partage entre 5 acteurs, différence VA vs Résultat, VA client / valeur perçue).",
+        "Marché & concurrence : prix/quantité d'équilibre, preneur vs faiseur de prix, chocs O/D, 5 conditions CPP (Walras).",
+        "Défaillances de marché (asymétrie, externalités, biens collectifs), monopole, oligopole, cartel/entente, Stackelberg.",
+        "Circuit économique : 6 secteurs institutionnels, PIB réel & limites, inflation/désinflation/déflation, pouvoir d'achat, chômage BIT, balance commerciale, Carré magique de Kaldor."
+      ],
+      excludedItems: [
+        "Valeur ajoutée d'une filière (pas au programme 2025-2026).",
+        "Politiques économiques (2.4 : budgétaire, monétaire, protectionnisme/libre-échange) — reportées à janvier.",
+        "Stratégies & diagnostic stratégique (1.2.C & Section 4 : concurrence monopolistique, 5 forces de Porter, stratégies génériques, Nokia/BIC/Renault-Nissan) — reportés à janvier."
+      ]
     }
   ],
   blocks: [

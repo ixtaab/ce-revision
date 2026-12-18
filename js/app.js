@@ -129,19 +129,27 @@
 
       '<div class="card">' +
         '<div class="card-title"><span>✂️ Matrice Stratégique : Quoi réviser vs Quoi Zapper aujourd\'hui</span><span class="badge badge-emerald">Gain de temps maximal</span></div>' +
-        '<div class="table-wrap"><table class="data-table">' +
-          '<thead><tr><th>Bloc &amp; Note</th><th>Poids estimé</th><th>✅ AU PROGRAMME (18/12)</th><th>🚫 EXCLU (Ne pas réviser aujourd\'hui)</th></tr></thead>' +
-          '<tbody>' +
-            d.scopeMatrix.map(function (r) {
-              return '<tr>' +
-                '<td><strong>' + r.part + '</strong><br><span class="badge badge-accent">' + r.note + '</span></td>' +
-                '<td><strong>' + r.weight + '</strong></td>' +
-                '<td style="color:var(--text-primary)">' + r.included + '</td>' +
-                '<td style="color:var(--red)">' + r.excluded + '</td>' +
-              '</tr>';
-            }).join("") +
-          '</tbody>' +
-        '</table></div>' +
+        d.scopeMatrix.map(function (r) {
+          return '<div class="scope-card">' +
+            '<div class="scope-head">' +
+              '<div><strong>' + r.part + '</strong></div>' +
+              '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">' +
+                '<span class="badge badge-accent">' + r.note + '</span>' +
+                '<span class="badge">' + r.weight + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="scope-cols">' +
+              '<div class="scope-col scope-col-ok">' +
+                '<div class="enonce-col-title" style="color:var(--emerald)">✅ AU PROGRAMME (18/12)</div>' +
+                '<ul class="enonce-list">' + r.includedItems.map(function (x) { return '<li>' + x + '</li>'; }).join("") + '</ul>' +
+              '</div>' +
+              '<div class="scope-col scope-col-no">' +
+                '<div class="enonce-col-title" style="color:var(--red)">🚫 EXCLU (Ne pas réviser aujourd\'hui)</div>' +
+                '<ul class="enonce-list">' + r.excludedItems.map(function (x) { return '<li>' + x + '</li>'; }).join("") + '</ul>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join("") +
       '</div>' +
 
       '<div class="card">' +
@@ -267,11 +275,11 @@
       '</div>' +
       '<div class="card">' +
         '<div class="card-title"><span>' + active.title + '</span><span class="badge ' + active.badgeClass + '">' + active.badge + '</span></div>' +
-        '<div class="callout callout-accent"><div class="callout-title">📄 Énoncé / Contexte</div><div>' + active.context + '</div></div>' +
+        '<div class="enonce-box"><div class="enonce-col-title">📄 Énoncé / Contexte</div>' + active.context + '</div>' +
         '<div style="margin-bottom:12px;"><button class="btn btn-sm btn-primary" id="ann-show-all">Tout afficher / masquer</button></div>' +
         active.questions.map(function (item, idx) {
-          return '<div class="card" style="background:var(--bg-tertiary);">' +
-            '<div style="font-weight:700;margin-bottom:8px;">' + item.q + '</div>' +
+          return '<div class="question-card">' +
+            '<div class="question-title">' + item.q + '</div>' +
             '<button class="btn btn-sm btn-emerald" data-toggle-sol="' + idx + '">👁️ Afficher / Masquer corrigé</button>' +
             '<div class="solution-box hidden" id="ann-sol-' + idx + '">' + item.a + '</div>' +
           '</div>';
@@ -359,7 +367,7 @@
             '<span class="badge ' + (q.note === 'CC1' ? 'badge-red' : 'badge-emerald') + '">' + q.note + ' • ' + q.cat.toUpperCase() + '</span>' +
             '<span style="font-size:0.8rem;color:var(--text-muted)">Q' + (idx + 1) + ' (' + q.id.toUpperCase() + ')</span>' +
           '</div>' +
-          '<div style="font-weight:700;">' + q.q + '</div>' +
+          '<div class="qcm-question">' + q.q + '</div>' +
           '<div class="qcm-options">' +
             q.opts.map(function (opt, oi) {
               var cls = "qcm-opt";
@@ -450,14 +458,14 @@
     p.sections.forEach(function (sec) {
       html += '<div class="card"><div class="card-title"><span>' + sec.title + '</span><span class="badge ' + sec.badgeClass + '">' + sec.badge + '</span></div>';
       sec.exercises.forEach(function (ex) {
-        html += '<div class="callout" style="margin-bottom:14px;">' +
+        html += '<div class="callout" style="margin-bottom:16px;">' +
           '<div class="callout-title">' + ex.title + '</div>' +
-          '<p style="margin:4px 0 12px;font-size:0.9rem;">' + ex.enonce + '</p>' +
+          '<div class="enonce-box">' + ex.enonce + '</div>' +
           ex.items.map(function (it) {
             var ok = Boolean(state.partielChecks[it.id]);
-            return '<div class="card" style="background:var(--bg-secondary);margin-bottom:10px;">' +
-              '<div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;">' +
-                '<div style="font-weight:700;">' + it.q + '</div>' +
+            return '<div class="question-card">' +
+              '<div class="question-title" style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;">' +
+                '<span>' + it.q + '</span>' +
                 '<span class="badge">' + it.pts + ' pts</span>' +
               '</div>' +
               '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">' +

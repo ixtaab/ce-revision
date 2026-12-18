@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connaissance de l'entreprise — Révision 4h (CC1 + CC2)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Navigation principale">
+      <div class="sidebar-header">
+        <div class="brand-row">
+          <div class="brand-title">⚡ CE • 4h Prep</div>
+          <span class="brand-badge">18/12 • CC1+CC2</span>
+        </div>
+        <div class="brand-sub">XLG3TU040 • L2 Info Nantes • M. Catalo</div>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-label">
+          <span>Progression Révision</span>
+          <span id="global-progress-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div id="global-progress-bar" class="progress-fill"></div>
+        </div>
+        <div id="global-progress-sub" class="widget-sub">0 / 18 tâches • 0 QCM • 0 cartes</div>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-label">
+          <span>Chrono Session (4h00)</span>
+          <span id="timer-status" style="color:var(--text-muted);">En pause</span>
+        </div>
+        <div id="global-timer-display" class="timer-display">04:00:00</div>
+        <div class="timer-controls">
+          <button id="timer-toggle" class="btn btn-sm btn-primary" style="flex:1;">▶ Démarrer</button>
+          <button id="timer-reset" class="btn btn-sm" title="Réinitialiser à 4h00">⟲</button>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="strategie">
+          <span class="nav-item-left"><span>🎯</span><span>Plan 4h &amp; Stratégie</span></span>
+          <span class="nav-pill">Priorités</span>
+        </button>
+        <button class="nav-item" data-view="cours">
+          <span class="nav-item-left"><span>📘</span><span>Fiches de Cours</span></span>
+          <span class="nav-pill">6 Fiches</span>
+        </button>
+        <button class="nav-item" data-view="simulateurs">
+          <span class="nav-item-left"><span>🧮</span><span>Labos &amp; Simulateurs</span></span>
+          <span class="nav-pill">3 Labos</span>
+        </button>
+        <button class="nav-item" data-view="annales">
+          <span class="nav-item-left"><span>📝</span><span>Annales &amp; Cas</span></span>
+          <span class="nav-pill">6 Cas</span>
+        </button>
+        <button class="nav-item" data-view="qcm">
+          <span class="nav-item-left"><span>✅</span><span>QCM Entraînement</span></span>
+          <span class="nav-pill">45 Q</span>
+        </button>
+        <button class="nav-item" data-view="partiel">
+          <span class="nav-item-left"><span>⏱️</span><span>CC Blanc 2h00</span></span>
+          <span class="nav-pill">CC1+CC2</span>
+        </button>
+        <button class="nav-item" data-view="flashcards">
+          <span class="nav-item-left"><span>🃏</span><span>Flashcards &amp; Pièges</span></span>
+          <span class="nav-pill">42</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="btn" style="width:100%;">☀️ Passer en thème Clair</button>
+      </div>
+    </aside>
+
+    <div class="main-wrapper">
+      <header class="mobile-topbar">
+        <button id="mobile-menu-btn" class="btn btn-sm" aria-label="Menu">☰ Menu</button>
+        <div class="mobile-title">⚡ CE • CC1 + CC2 (4h)</div>
+        <button id="mobile-theme-btn" class="btn btn-sm" aria-label="Thème">☀️</button>
+      </header>
+
+      <main id="main-content" class="main-content"></main>
+    </div>
+  </div>
+
+  <script defer src="js/data-strategie.js"></script>
+  <script defer src="js/data-cours.js"></script>
+  <script defer src="js/simulators.js"></script>
+  <script defer src="js/data-annales.js"></script>
+  <script defer src="js/data-qcm.js"></script>
+  <script defer src="js/data-partiel.js"></script>
+  <script defer src="js/data-flashcards.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

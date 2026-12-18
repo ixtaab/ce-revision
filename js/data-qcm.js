@@ -72,7 +72,7 @@ window.CE_QCM = [
       "Encaissements − Décaissements"
     ],
     ans: 1,
-    expl: "VP = Biens (en VNC) + Créances + Disponibilités − Dettes = Capitaux propres au bilan."
+    expl: "VP = Biens (en Valeur Nette Comptable = VNC) + Créances + Disponibilités − Dettes = Capitaux propres au bilan."
   },
   {
     id: "q7", cat: "compta", note: "CC1",
@@ -93,7 +93,7 @@ window.CE_QCM = [
       "Une charge de 5 000 € au Compte de résultat ET un décaissement de 5 000 € en trésorerie",
       "Une charge de 5 000 € au Compte de résultat et AUCUN impact sur la trésorerie",
       "Aucun impact sur le Compte de résultat mais −5 000 € en trésorerie",
-      "Une augmentation de la VNC du bien à 30 000 €"
+      "Une augmentation de la Valeur Nette Comptable (VNC) du bien à 30 000 €"
     ],
     ans: 1,
     expl: "L'amortissement constate la perte de valeur (usure) : c'est une charge calculée non décaissée (aucune sortie d'argent)."
@@ -104,11 +104,11 @@ window.CE_QCM = [
     opts: [
       "Les 2 500 € figurent en charges au Compte de résultat",
       "Seuls les 2 000 € de capital figurent au Compte de résultat",
-      "Seuls les 500 € d'intérêts figurent en charges financières au CR ; les 2 500 € sortent de la trésorerie",
+      "Seuls les 500 € d'intérêts figurent en charges financières au Compte de Résultat ; les 2 500 € sortent de la trésorerie",
       "Rien ne sort de la trésorerie"
     ],
     ans: 2,
-    expl: "Le remboursement du capital réduit la dette au bilan (pas une charge !). Seuls les intérêts (500 €) sont une charge financière au CR. La trésorerie diminue de 2 500 €."
+    expl: "Le remboursement du capital réduit la dette au bilan (pas une charge !). Seuls les intérêts (500 €) sont une charge financière au Compte de Résultat. La trésorerie diminue de 2 500 €."
   },
   {
     id: "q10", cat: "compta", note: "CC1",
@@ -206,7 +206,7 @@ window.CE_QCM = [
       "Micro-entrepreneur"
     ],
     ans: 2,
-    expl: "En SASU (comme le président de SAS ou le gérant minoritaire de SARL), le dirigeant est assimilé salarié. En EI et EURL (associé unique), il est TNS."
+    expl: "En SASU (comme le président de SAS ou le gérant minoritaire de SARL), le dirigeant est assimilé salarié. En EI et EURL (associé unique), il est TNS (Travailleur Non Salarié)."
   },
   {
     id: "q18", cat: "juridique", note: "CC1",
@@ -278,7 +278,7 @@ window.CE_QCM = [
       "0 € grâce au quotient familial"
     ],
     ans: 2,
-    expl: "Les 2 conditions du taux réduit sont remplies (CA ≤ 10 M€ et ≥ 75 % PP). IS = 42 500 × 15 % (6 375 €) + 7 500 × 25 % (1 875 €) = 8 250 €."
+    expl: "Les 2 conditions du taux réduit sont remplies (CA ≤ 10 M€ et ≥ 75 % détenus par des personnes physiques). IS = 42 500 × 15 % (6 375 €) + 7 500 × 25 % (1 875 €) = 8 250 €."
   },
   {
     id: "q24", cat: "fiscalite", note: "CC1",
@@ -516,7 +516,7 @@ window.CE_QCM = [
   },
   {
     id: "q43", cat: "eco-circuit", note: "CC2",
-    q: "Si votre salaire augmente de +2 % sur l'année et que l'inflation (IPC) est de +4,5 %, qu'advient-il de votre pouvoir d'achat ?",
+    q: "Si votre salaire augmente de +2 % sur l'année et que l'inflation (IPC — Indice des Prix à la Consommation) est de +4,5 %, qu'advient-il de votre pouvoir d'achat ?",
     opts: [
       "Il augmente de +2 %",
       "Il baisse (les prix ont augmenté plus vite que le revenu nominal)",

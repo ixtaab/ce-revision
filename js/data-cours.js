@@ -18,7 +18,7 @@ window.CE_COURS = [
           <li><strong>Système :</strong> ensemble d'éléments en interaction dynamique, organisé en fonction d'un but :
             <ul>
               <li><strong>Ouvert :</strong> échange des flux (biens, travail, capitaux, informations) avec son environnement (clients, fournisseurs, banques, État, concurrents).</li>
-              <li><strong>Finalisé :</strong> poursuit des objectifs (profit/pérennité au sens strict ; satisfaction des membres ou mission sociale pour l'ESS/coopératives).</li>
+              <li><strong>Finalisé :</strong> poursuit des objectifs (profit/pérennité au sens strict ; satisfaction des membres ou mission sociale pour l'ESS = Économie Sociale et Solidaire / coopératives).</li>
               <li><strong>Organisé &amp; régulé :</strong> fonctions spécialisées (production, achats, marketing, finance, RH) avec rétroaction (<em>feedback</em>) pour corriger les écarts.</li>
             </ul>
           </li>
@@ -61,7 +61,7 @@ window.CE_COURS = [
                 <td>
                   <ul class="enonce-list">
                     <li><strong>Entreprise au sens strict (lucrative) :</strong> profit / enrichissement des propriétaires.</li>
-                    <li><strong>ESS / non lucrative :</strong> coopératives, mutuelles, associations (service aux membres / intérêt général).</li>
+                    <li><strong>ESS (Économie Sociale et Solidaire) / non lucrative :</strong> coopératives, mutuelles, associations (service aux membres / intérêt général).</li>
                     <li><strong>Production marchande vs non marchande</strong></li>
                   </ul>
                 </td>
@@ -101,10 +101,11 @@ window.CE_COURS = [
       <div class="cours-block">
         <h3>2. Les 4 formules vitales à connaître par cœur</h3>
         <div class="formula-box">
-1) Valeur du Patrimoine (VP) = Biens (VNC) + Créances + Disponibilités − Dettes = Capitaux propres
+1) Valeur du Patrimoine (VP) = Biens (en Valeur Nette Comptable = VNC) + Créances + Disponibilités − Dettes = Capitaux propres
 2) Trésorerie fin = Trésorerie début + Encaissements (recettes) − Décaissements (dépenses)
 3) Résultat comptable = Produits − Charges = VP fin − VP début   (hors apports / prélèvements)
-4) Amortissement linéaire annuel = Valeur brute / Durée N   |   VNC = Valeur brute − Cumul amortissements
+4) Amortissement linéaire annuel = Valeur brute / Durée N
+   Valeur Nette Comptable (VNC) = Valeur brute d'achat − Cumul des amortissements
         </div>
       </div>
 
@@ -119,7 +120,7 @@ window.CE_COURS = [
                 <tbody>
                   <tr>
                     <td>
-                      <strong>Actif immobilisé</strong> (en VNC)<br>
+                      <strong>Actif immobilisé</strong> (en <em>Valeur Nette Comptable</em> = valeur brute − amortissements)<br>
                       • Immo corporelles (voiture, atelier...)<br>
                       • Immo incorporelles / financières<br><br>
                       <strong>Actif circulant</strong><br>
@@ -207,7 +208,7 @@ window.CE_COURS = [
               </tr>
               <tr>
                 <td><strong>2. Achat d'une immobilisation</strong> (ex. voiture 20 000 €)</td>
-                <td><strong>AUCUN</strong> impact immédiat au CR.</td>
+                <td><strong>AUCUN</strong> impact immédiat au Compte de Résultat.</td>
                 <td><strong>− 20 000 €</strong> (décaissement comptant).</td>
                 <td>Actif immobilisé +20 000 €, Disponibilités −20 000 €.</td>
               </tr>
@@ -215,11 +216,11 @@ window.CE_COURS = [
                 <td><strong>3. Amortissement</strong> (usure annuelle)</td>
                 <td><strong>Charge</strong> (dotation) → diminue le résultat.</td>
                 <td><strong>AUCUN</strong> (charge non décaissée).</td>
-                <td>Diminue la VNC à l'actif et le résultat au passif.</td>
+                <td>Diminue la Valeur Nette Comptable (VNC) à l'actif et le résultat au passif.</td>
               </tr>
               <tr>
                 <td><strong>4. Emprunt bancaire</strong> (obtention &amp; remboursement)</td>
-                <td>Capital = <strong>AUCUN impact CR</strong>. Seuls les <strong>intérêts</strong> sont une charge financière.</td>
+                <td>Capital = <strong>AUCUN impact au Compte de Résultat</strong>. Seuls les <strong>intérêts</strong> sont une charge financière.</td>
                 <td>Obtention = <strong>+ capital</strong> ; Échéance = <strong>− (capital + intérêts)</strong>.</td>
                 <td>Dette emprunt augmente puis baisse du capital remboursé.</td>
               </tr>
@@ -283,7 +284,7 @@ window.CE_COURS = [
                 <td>Aucun</td>
                 <td>Patrimoine pro (EI)</td>
                 <td>Micro-social (% du CA encaissé)</td>
-                <td>IR (micro-BIC/BNC ou versement libératoire)</td>
+                <td>IR (micro-BIC / BNC ou versement libératoire)</td>
               </tr>
               <tr>
                 <td><strong>EI (classique)</strong></td>
@@ -298,8 +299,8 @@ window.CE_COURS = [
                 <td>1 associé</td>
                 <td>Libre (1 €)</td>
                 <td>Limitée aux apports</td>
-                <td>Gérant unique = <strong>TNS</strong></td>
-                <td>IR de base si PP (option IS)</td>
+                <td>Gérant unique = <strong>TNS (Travailleur Non Salarié)</strong></td>
+                <td>IR de base si personne physique (option IS)</td>
               </tr>
               <tr>
                 <td><strong>SASU</strong> (SAS à 1)</td>
@@ -389,7 +390,7 @@ window.CE_COURS = [
         <div class="grid-2">
           <div class="card" style="margin-bottom:0">
             <div class="card-title">Impôt sur le Revenu (IR — barème 2026 sur 2025)</div>
-            <p style="font-size:0.86rem;">EI, EURL (PP), micro-entrepreneur. Calcul en 3 étapes :</p>
+            <p style="font-size:0.86rem;">EI, EURL (associé personne physique), micro-entrepreneur. Calcul en 3 étapes :</p>
             <ol style="font-size:0.86rem;padding-left:18px">
               <li>Diviser le revenu imposable par le <strong>nombre de parts</strong> (<code>R / parts</code>).</li>
               <li>Appliquer le barème à 1 part :<br>
@@ -399,7 +400,7 @@ window.CE_COURS = [
               </li>
               <li>Multiplier par le nombre de parts.</li>
             </ol>
-            <p style="font-size:0.84rem;margin-bottom:0"><strong>Micro :</strong> abattement <strong>71 %</strong> (vente BIC → 29 % CA), <strong>50 %</strong> (services BIC), <strong>34 %</strong> (BNC). Versement libératoire : <strong>1 %</strong> / <strong>1,7 %</strong> / <strong>2,2 %</strong>.<br><em>Attention EI à l'IR :</em> rémunération dirigeant non déductible.</p>
+            <p style="font-size:0.84rem;margin-bottom:0"><strong>Micro :</strong> abattement <strong>71 %</strong> (vente BIC = Bénéfices Industriels et Commerciaux → 29 % CA), <strong>50 %</strong> (services BIC), <strong>34 %</strong> (BNC = Bénéfices Non Commerciaux). Versement libératoire : <strong>1 %</strong> / <strong>1,7 %</strong> / <strong>2,2 %</strong>.<br><em>Attention EI à l'IR :</em> rémunération dirigeant non déductible.</p>
           </div>
 
           <div class="card" style="margin-bottom:0">
@@ -422,12 +423,12 @@ Taux réduit PME = 15 % (jusqu'à 42 500 € de bénéfice)
       <div class="cours-block">
         <h3>3. TVA &amp; Protection sociale</h3>
         <ul>
-          <li><strong>TVA :</strong> impôt indirect <strong>neutre pour l'entreprise</strong> (<code>TVA reversée = collectée − déductible</code>), payé par le <strong>consommateur final</strong> (<code>TTC = HT × (1 + t)</code>). Les ventes et achats au CR sont donc <strong>HT</strong>.</li>
+          <li><strong>TVA :</strong> impôt indirect <strong>neutre pour l'entreprise</strong> (<code>TVA reversée = collectée − déductible</code>), payé par le <strong>consommateur final</strong> (<code>TTC = HT × (1 + t)</code>). Les ventes et achats au Compte de Résultat sont donc <strong>Hors Taxes (HT)</strong>.</li>
           <li><strong>Protection sociale :</strong>
             <ul>
               <li><strong>Salarié :</strong> protection complète (accidents du travail + chômage inclus).</li>
               <li><strong>Assimilé salarié</strong> (Président SAS/SASU, gérant minoritaire SARL) : régime général, mais <strong>PAS d'assurance chômage</strong> sur mandat.</li>
-              <li><strong>TNS</strong> (EI, gérant majoritaire SARL/EURL) : cotisations moindres, mais couverture réduite (pas d'accident du travail de base ni chômage).</li>
+              <li><strong>TNS (Travailleur Non Salarié)</strong> (EI, gérant majoritaire SARL/EURL) : cotisations moindres, mais couverture réduite (pas d'accident du travail de base ni chômage).</li>
             </ul>
           </li>
         </ul>
@@ -486,7 +487,7 @@ PIB ≈ Somme des Valeurs Ajoutées résidentes (+ impôts sur produits − subv
               <li>Progrès technique (coûts ↓) → O vers la droite → <strong>Prix ↓ et Quantité ↑</strong>.</li>
             </ul>
           </li>
-          <li><strong>5 conditions CPP (Walras) :</strong> 1) <strong>Atomicité</strong> (preneurs de prix / <em>price takers</em>, ex. vente au cadran), 2) <strong>Homogénéité</strong>, 3) <strong>Fluidité</strong> (libre entrée/sortie), 4) <strong>Transparence</strong>, 5) <strong>Mobilité parfaite</strong> des facteurs.</li>
+          <li><strong>5 conditions de la Concurrence Pure et Parfaite (CPP — Walras) :</strong> 1) <strong>Atomicité</strong> (preneurs de prix / <em>price takers</em>, ex. vente au cadran), 2) <strong>Homogénéité</strong>, 3) <strong>Fluidité</strong> (libre entrée/sortie), 4) <strong>Transparence</strong>, 5) <strong>Mobilité parfaite</strong> des facteurs.</li>
           <li><strong>3 défaillances de marché :</strong> <strong>Asymétries d'information</strong>, <strong>Externalités</strong> (positives ou négatives comme la pollution → quotas CO₂), <strong>Biens collectifs</strong> (non-rivalité + non-excluabilité).</li>
         </ul>
 
@@ -494,7 +495,7 @@ PIB ≈ Somme des Valeurs Ajoutées résidentes (+ impôts sur produits − subv
           <table class="data-table">
             <thead><tr><th>Structure (Stackelberg)</th><th>Acteurs</th><th>Pouvoir de marché &amp; risques</th></tr></thead>
             <tbody>
-              <tr><td><strong>CPP</strong></td><td>Nombreux offreurs / Nombreux demandeurs</td><td>Tous <strong>preneurs de prix</strong>. Prix d'équilibre optimal.</td></tr>
+              <tr><td><strong>CPP</strong> (Concurrence Pure et Parfaite)</td><td>Nombreux offreurs / Nombreux demandeurs</td><td>Tous <strong>preneurs de prix</strong>. Prix d'équilibre optimal.</td></tr>
               <tr><td><strong>Monopole</strong></td><td>1 offreur / Nombreux demandeurs</td><td><strong>Faiseur de prix</strong> (<em>price maker</em> : naturel, légal ou technique). Prix plus élevé, quantité moindre.</td></tr>
               <tr><td><strong>Oligopole</strong> (duopole, à franges)</td><td>Quelques offreurs / Nombreux demandeurs</td><td>Interdépendance forte. Risque d'<strong>entente / cartel interdit</strong> sanctionné par l'<strong>Autorité de la concurrence</strong>.</td></tr>
               <tr><td><strong>Monopsone / Oligopsone</strong></td><td>Nombreux offreurs / 1 ou quelques demandeurs</td><td>Pouvoir de négociation côté acheteurs (ex. centrales d'achat).</td></tr>
@@ -522,11 +523,11 @@ PIB ≈ Somme des Valeurs Ajoutées résidentes (+ impôts sur produits − subv
           <table class="data-table">
             <thead><tr><th>Secteur institutionnel</th><th>Fonction principale</th><th>Ressources principales</th></tr></thead>
             <tbody>
-              <tr><td><strong>1. Ménages</strong> (+ EI)</td><td>Consommer (C), fournir le travail, épargner (S).</td><td>Salaires, revenus mixtes, propriété, prestations sociales.</td></tr>
+              <tr><td><strong>1. Ménages</strong> (+ Entreprises Individuelles)</td><td>Consommer (C), fournir le travail, épargner (S).</td><td>Salaires, revenus mixtes, propriété, prestations sociales.</td></tr>
               <tr><td><strong>2. SNF</strong> (Sociétés Non Financières)</td><td>Produire des biens et services marchands non financiers.</td><td>Chiffre d'affaires (ventes).</td></tr>
               <tr><td><strong>3. SF</strong> (Sociétés Financières)</td><td>Intermédiation financière et <strong>création monétaire par le crédit</strong>.</td><td>Intérêts reçus, commissions, primes d'assurance.</td></tr>
-              <tr><td><strong>4. APU</strong> (Admin. Publiques)</td><td>Services <strong>non marchands</strong> et redistribution.</td><td>Prélèvements obligatoires (impôts, cotisations).</td></tr>
-              <tr><td><strong>5. ISBLSM</strong> (Associations/ONG)</td><td>Services non marchands aux ménages.</td><td>Dons, cotisations volontaires, subventions.</td></tr>
+              <tr><td><strong>4. APU</strong> (Administrations Publiques)</td><td>Services <strong>non marchands</strong> et redistribution.</td><td>Prélèvements obligatoires (impôts, cotisations).</td></tr>
+              <tr><td><strong>5. ISBLSM</strong> (Institutions Sans But Lucratif au Service des Ménages)</td><td>Services non marchands aux ménages (associations, ONG).</td><td>Dons, cotisations volontaires, subventions.</td></tr>
               <tr><td><strong>6. Reste du monde (RDM)</strong></td><td>Échanges internationaux (Exportations X / Importations M).</td><td>Recettes d'importations / flux de capitaux.</td></tr>
             </tbody>
           </table>
@@ -560,11 +561,11 @@ PIB ≈ Somme des Valeurs Ajoutées résidentes (+ impôts sur produits − subv
               </tr>
               <tr>
                 <td><strong>2. Inflation, Déflation &amp; Pouvoir d'achat</strong></td>
-                <td><strong>Inflation :</strong> hausse <em>générale, durable et cumulative</em> des prix (IPC).<br><strong>Désinflation :</strong> ralentissement de l'inflation.<br><strong>Déflation :</strong> baisse générale des prix.</td>
+                <td><strong>Inflation :</strong> hausse <em>générale, durable et cumulative</em> des prix (IPC = Indice des Prix à la Consommation).<br><strong>Désinflation :</strong> ralentissement de l'inflation.<br><strong>Déflation :</strong> baisse générale des prix.</td>
                 <td><strong>Danger déflation :</strong> report d'achats → chute demande → baisse profits/salaires → chômage.<br><strong>Pouvoir d'achat :</strong> si revenu +2 % et inflation +4 %, le pouvoir d'achat <strong>baisse</strong>.</td>
               </tr>
               <tr>
-                <td><strong>3. Chômage (BIT)</strong></td>
+                <td><strong>3. Chômage (BIT : Bureau International du Travail)</strong></td>
                 <td><code>Taux = (Chômeurs BIT / Population active) × 100</code>.<br>Population active = actifs occupés + chômeurs.</td>
                 <td>Chômage <strong>conjoncturel</strong> (ralentissement demande) vs <strong>structurel</strong> (qualifications, rigidités).</td>
               </tr>

@@ -67,7 +67,7 @@ window.CE_ANNALES = [
             '</tbody>' +
           '</table></div>' +
           '<ul class="sol-list">' +
-            '<li><strong>Voiture (VNC) :</strong> <code>20 000 − (20 000 / 5) = 16 000 €</code> (amortissement = 4 000 €).</li>' +
+            '<li><strong>Voiture en Valeur Nette Comptable (VNC) :</strong> <code>20 000 − (20 000 / 5) = 16 000 €</code> (amortissement = 4 000 €).</li>' +
             '<li><strong>Dettes fin :</strong> Emprunt restant <code>8 000 €</code> (10 000 − 2 000) + Dettes fournisseurs <code>1 250 €</code> (15 000 − 13 750).</li>' +
           '</ul>' +
           '<div class="sol-final">✅ VP au 31/12/N = 16 000 + 12 250 − 8 000 − 1 250 = 19 000 €</div>'
@@ -88,7 +88,7 @@ window.CE_ANNALES = [
           '</table></div>' +
           '<ul class="sol-list">' +
             '<li><strong>Méthode VP :</strong> <code>VP fin (19 000) − VP début (12 000) = +7 000 €</code>.</li>' +
-            '<li><strong>Pourquoi Résultat (7 000 €) ≠ Trésorerie (12 250 €) ?</strong> Présence de la trésorerie initiale (2 000 €), amortissement non décaissé (+4 000 €), remboursement du capital emprunté (−2 000 € hors CR), et dette fournisseur non encore réglée (+1 250 €).</li>' +
+            '<li><strong>Pourquoi Résultat (7 000 €) ≠ Trésorerie (12 250 €) ?</strong> Présence de la trésorerie initiale (2 000 €), amortissement non décaissé (+4 000 €), remboursement du capital emprunté (−2 000 € hors Compte de Résultat), et dette fournisseur non encore réglée (+1 250 €).</li>' +
           '</ul>'
       },
       {
@@ -212,7 +212,7 @@ window.CE_ANNALES = [
         '<div class="enonce-col">' +
           '<div class="enonce-col-title">💸 Tension de trésorerie</div>' +
           '<ul class="enonce-list">' +
-            '<li><strong>Clients grande distribution (MDD) :</strong> délais de paiement de <span class="val-chip">6 mois</span></li>' +
+            '<li><strong>Clients grande distribution (MDD = Marques de Distributeurs) :</strong> délais de paiement de <span class="val-chip">6 mois</span></li>' +
             '<li><strong>Déficit mensuel de trésorerie :</strong> <span class="val-chip">−100 000 € / mois</span> malgré un CA en hausse</li>' +
             '<li><strong>Solutions mobilisées :</strong> refus banques → crowdfunding militant + <strong>affacturage</strong></li>' +
           '</ul>' +
@@ -231,7 +231,7 @@ window.CE_ANNALES = [
         q: "2. Définition du Chiffre d'Affaires (CA) & pourquoi « pérennité incertaine » ?",
         a:
           '<ul class="sol-list">' +
-            '<li><strong>CA :</strong> valeur des ventes HT facturées de biens/services enregistrées en produits au CR (comptabilité d\'engagement : qu\'elles soient encaissées ou non).</li>' +
+            '<li><strong>CA :</strong> valeur des ventes HT facturées de biens/services enregistrées en produits au Compte de Résultat (comptabilité d\'engagement : qu\'elles soient encaissées ou non).</li>' +
             '<li><strong>Pérennité incertaine :</strong> risque de <strong>cessation de paiement</strong> (incapacité de régler les dettes exigibles avec l\'actif disponible) imposant le dépôt de bilan au <strong>Tribunal de commerce</strong>, pouvant aboutir au redressement ou à la <strong>liquidation judiciaire</strong> (« mort » de l\'entreprise).</li>' +
           '</ul>'
       },
@@ -266,7 +266,7 @@ window.CE_ANNALES = [
         '<div class="enonce-col">' +
           '<div class="enonce-col-title">🏛️ TD Fiscalité 2026 (Sujets A &amp; B)</div>' +
           '<ul class="enonce-list">' +
-            '<li><strong>Sujet A (EI / Micro) :</strong> Bénéfice = <span class="val-chip">50 000 €</span> (célibataire 1 part vs couple 3 parts vs micro BIC achat-revente)</li>' +
+            '<li><strong>Sujet A (EI / Micro) :</strong> Bénéfice = <span class="val-chip">50 000 €</span> (célibataire 1 part vs couple 3 parts vs micro BIC [Bénéfices Industriels et Commerciaux] achat-revente)</li>' +
             '<li><strong>Sujet B (IS) :</strong> Résultat avant impôt = <span class="val-chip">50 000 €</span>, CA = <span class="val-chip">50 M€</span>, pertes reportables = <span class="val-chip">20 000 €</span></li>' +
           '</ul>' +
         '</div>' +

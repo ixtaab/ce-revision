@@ -92,7 +92,7 @@ window.CE_PARTIEL = {
               q: "4. Calculez l'amortissement annuel puis établissez le Compte de Résultat de l'exercice N (avant impôt).",
               a:
                 '<ul class="sol-list">' +
-                  '<li><strong>Amortissement linéaire :</strong> <code>24 000 / 4 = 6 000 €</code> (VNC au 31/12/N = <code>18 000 €</code>).</li>' +
+                  '<li><strong>Amortissement linéaire :</strong> <code>24 000 / 4 = 6 000 €</code> (Valeur Nette Comptable / VNC au 31/12/N = <code>18 000 €</code>).</li>' +
                 '</ul>' +
                 '<div class="table-wrap"><table class="data-table">' +
                   '<thead><tr><th>CHARGES (Exercice N)</th><th class="num">€</th><th>PRODUITS (Exercice N)</th><th class="num">€</th></tr></thead>' +
@@ -113,7 +113,7 @@ window.CE_PARTIEL = {
               q: "5. Calculez la Valeur du Patrimoine au 31/12/N, vérifiez le Résultat et l'équilibre du Bilan de clôture.",
               a:
                 '<ul class="sol-list">' +
-                  '<li><strong>Actif fin :</strong> Immo VNC <code>18 000</code> + Créances clients <code>6 000</code> + Disponibilités <code>32 200</code> = <strong>56 200 €</strong>.</li>' +
+                  '<li><strong>Actif fin :</strong> Immo en Valeur Nette Comptable (VNC) <code>18 000</code> + Créances clients <code>6 000</code> + Disponibilités <code>32 200</code> = <strong>56 200 €</strong>.</li>' +
                   '<li><strong>Dettes fin :</strong> Emprunt restant (<code>16 000 − 4 000 = 12 000</code>) + Dettes fournisseurs <code>6 000</code> = <strong>18 000 €</strong>.</li>' +
                   '<li><strong>VP au 31/12/N :</strong> <code>56 200 − 18 000 = 38 200 €</code>.</li>' +
                 '</ul>' +
@@ -126,7 +126,7 @@ window.CE_PARTIEL = {
               a:
                 '<ul class="sol-list">' +
                   '<li><strong>Décomposition exacte de l\'écart (+2 000 €) :</strong>' +
-                    '<br><code>+6 000 €</code> (amortissement non décaissé) <code>− 4 000 €</code> (remboursement capital emprunt hors CR) <code>− 6 000 €</code> (créances clients non encaissées) <code>+ 6 000 €</code> (dettes fournisseurs non payées) = <strong>+2 000 €</strong>.' +
+                    '<br><code>+6 000 €</code> (amortissement non décaissé) <code>− 4 000 €</code> (remboursement capital emprunt hors Compte de Résultat) <code>− 6 000 €</code> (créances clients non encaissées) <code>+ 6 000 €</code> (dettes fournisseurs non payées) = <strong>+2 000 €</strong>.' +
                   '</li>' +
                   '<li><strong>Image juste et fidèle :</strong> exige l\'enregistrement de <em>toutes</em> les opérations d\'inventaire de fin d\'exercice : inventaire des <strong>stocks</strong> ET constatation des <strong>amortissements</strong>.</li>' +
                 '</ul>'
@@ -169,7 +169,7 @@ window.CE_PARTIEL = {
                       '<li><strong>Option IS (15 %) :</strong> <code>20 200 × 15 % = 3 030 €</code> → l\'<strong>IR reste nettement plus avantageux</strong>.</li>' +
                     '</ul>' +
                   '</li>' +
-                  '<li><strong>(b) SARL à 60 000 € (CA ≤ 10 M€ &amp; ≥ 75 % PP → taux réduit 15 % jusqu\'à 42 500 €) :</strong>' +
+                  '<li><strong>(b) SARL à 60 000 € (CA ≤ 10 M€ &amp; ≥ 75 % détenus par des personnes physiques → taux réduit 15 % jusqu\'à 42 500 €) :</strong>' +
                     '<ul>' +
                       '<li><strong>Sans pertes antérieures :</strong> <code>42 500 × 15 % (6 375) + 17 500 × 25 % (4 375) = 10 750 €</code> → Résultat net = <strong>49 250 €</strong>.</li>' +
                       '<li><strong>Avec 25 000 € de pertes reportables :</strong> Assiette = <code>60 000 − 25 000 = 35 000 €</code> → tout dans la tranche 15 % : <code>IS = 35 000 × 15 % = 5 250 €</code> → Résultat net = <code>60 000 − 5 250 = 54 750 €</code>.</li>' +
@@ -184,7 +184,7 @@ window.CE_PARTIEL = {
               a:
                 '<ul class="sol-list">' +
                   '<li><strong>Risque de « salarié déguisé » :</strong> le régime micro-entrepreneur est un régime simplifié de l\'EI qui ne doit pas masquer un contrat de travail. Face à des <strong>directives</strong>, un <strong>contrôle</strong> permanent et un pouvoir de <strong>sanction</strong> (lien de subordination), le juge peut requalifier la relation en contrat de travail (rappel de cotisations patronales + droits salariés). De plus, le micro-entrepreneur paie charges/impôt sur son CA sans déduire ses charges réelles.</li>' +
-                  '<li><strong>SARL vs SAS vs SA :</strong> <strong>SARL</strong> (2–100 associés, encadrement légal strict, gérant maj. TNS) ; <strong>SAS</strong> (≥ 2 associés, grande liberté statutaire, président assimilé salarié) ; <strong>SA</strong> (capital min. <strong>37 000 €</strong>, seule forme autorisant l\'appel public à l\'épargne / bourse).</li>' +
+                  '<li><strong>SARL vs SAS vs SA :</strong> <strong>SARL</strong> (2–100 associés, encadrement légal strict, gérant majoritaire = TNS [Travailleur Non Salarié]) ; <strong>SAS</strong> (≥ 2 associés, grande liberté statutaire, président assimilé salarié) ; <strong>SA</strong> (capital min. <strong>37 000 €</strong>, seule forme autorisant l\'appel public à l\'épargne / bourse).</li>' +
                 '</ul>'
             },
             {
@@ -297,8 +297,8 @@ window.CE_PARTIEL = {
                 '<div class="enonce-col-title">📊 Tableau de bord Macroéconomique</div>' +
                 '<ul class="enonce-list">' +
                   '<li><strong>Hausse moyenne des salaires nominaux :</strong> <span class="val-chip">+1,5 %</span></li>' +
-                  '<li><strong>Inflation (IPC) :</strong> <span class="val-chip">+3,5 %</span> &nbsp;|&nbsp; <strong>PIB nominal :</strong> <span class="val-chip">+3,0 %</span></li>' +
-                  '<li><strong>Population active :</strong> <span class="val-chip">30 M</span> | <strong>Chômeurs BIT :</strong> <span class="val-chip">2,4 M</span></li>' +
+                  '<li><strong>Inflation (IPC = Indice des Prix à la Consommation) :</strong> <span class="val-chip">+3,5 %</span> &nbsp;|&nbsp; <strong>PIB nominal :</strong> <span class="val-chip">+3,0 %</span></li>' +
+                  '<li><strong>Population active :</strong> <span class="val-chip">30 M</span> | <strong>Chômeurs BIT (Bureau International du Travail) :</strong> <span class="val-chip">2,4 M</span></li>' +
                   '<li><strong>Exportations (X) :</strong> <span class="val-chip">500 Md€</span> | <strong>Importations (M) :</strong> <span class="val-chip">560 Md€</span></li>' +
                 '</ul>' +
               '</div>' +
@@ -320,7 +320,7 @@ window.CE_PARTIEL = {
                     '<ul>' +
                       '<li><strong>4 grands torréfacteurs :</strong> <strong>oligopole</strong> (quelques offreurs, nombreux demandeurs) → risque d\'<strong>entente / cartel interdit</strong> sur les prix, sanctionné par l\'<strong>Autorité de la concurrence</strong>.</li>' +
                       '<li><strong>Quelques centrales d\'achat face à de nombreux producteurs :</strong> <strong>oligopsone</strong>.</li>' +
-                      '<li><strong>Bourse mondiale du café :</strong> proche de la <strong>CPP</strong> (atomicité, homogénéité, transparence → agents <strong>preneurs de prix</strong>).</li>' +
+                      '<li><strong>Bourse mondiale du café :</strong> proche de la <strong>CPP (Concurrence Pure et Parfaite)</strong> (atomicité, homogénéité, transparence → agents <strong>preneurs de prix</strong>).</li>' +
                     '</ul>' +
                   '</li>' +
                   '<li><strong>(c) Défaillances de marché :</strong> <strong>Externalité négative</strong> = pollution/déforestation liée au transport maritime ou à la culture intensive sans coût payé par le marché (d\'où quotas CO₂). <strong>Asymétrie d\'information</strong> = le vendeur connaît la vraie qualité/origine du café alors que l\'acheteur ne peut la vérifier avant achat (d\'où rôle des labels certifiés).</li>' +

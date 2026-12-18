@@ -192,7 +192,7 @@ window.CE_SIMULATORS = (function () {
             '<div class="table-wrap"><table class="data-table">' +
               '<thead><tr><th>ACTIF</th><th class="num">€</th><th>PASSIF</th><th class="num">€</th></tr></thead>' +
               '<tbody>' +
-                '<tr><td>Immo nette (VNC)</td><td class="num">' + fmtEuro(immoVncFin) + '</td><td>Capital</td><td class="num">' + fmtEuro(st.apport) + '</td></tr>' +
+                '<tr><td>Immo nette (VNC = Valeur Nette Comptable)</td><td class="num">' + fmtEuro(immoVncFin) + '</td><td>Capital</td><td class="num">' + fmtEuro(st.apport) + '</td></tr>' +
                 '<tr><td>Créances clients</td><td class="num">' + fmtEuro(creancesFin) + '</td><td>Résultat exercice</td><td class="num">' + fmtEuro(resultat) + '</td></tr>' +
                 '<tr><td>Disponibilités</td><td class="num">' + fmtEuro(actifDispoFin) + '</td><td>Emprunt restant</td><td class="num">' + fmtEuro(empruntFin) + '</td></tr>' +
                 '<tr><td></td><td></td><td>Dettes fournisseurs' + (decouvertPassifFin > 0 ? ' + Découvert' : '') + '</td><td class="num">' + fmtEuro(dettesFournFin + decouvertPassifFin) + '</td></tr>' +
@@ -280,9 +280,9 @@ window.CE_SIMULATORS = (function () {
         '<div class="input-group"><label>% capital détenu par pers. physiques</label><input id="f-pp" class="input-control" type="number" min="0" max="100" value="100"></div>' +
         '<div class="input-group"><label>Régime Micro (type activité)</label>' +
           '<select id="f-micro" class="input-control">' +
-            '<option value="0.71,0.01">Achat-revente BIC (abat. 71 %, lib. 1 %)</option>' +
+            '<option value="0.71,0.01">Achat-revente BIC [Bénéfices Ind. &amp; Comm.] (abat. 71 %, lib. 1 %)</option>' +
             '<option value="0.50,0.017">Prestations services BIC (abat. 50 %, lib. 1,7 %)</option>' +
-            '<option value="0.34,0.022">Activité libérale BNC (abat. 34 %, lib. 2,2 %)</option>' +
+            '<option value="0.34,0.022">Activité libérale BNC [Bénéfices Non Comm.] (abat. 34 %, lib. 2,2 %)</option>' +
           '</select>' +
         '</div>' +
       '</div>' +
@@ -329,7 +329,7 @@ window.CE_SIMULATORS = (function () {
             '<div class="card-title">2. Impôt sur les Sociétés (IS)</div>' +
             '<p style="margin:0 0 6px;font-size:0.86rem;">Assiette = <code>' + fmtEuro(ben) + ' − ' + fmtEuro(pertes) + ' = ' + fmtEuro(assietteIS) + '</code></p>' +
             '<p style="margin:0 0 6px;font-size:0.82rem;">' +
-              'CA ≤ 10 M€ : ' + (condCA ? '✅ Oui' : '❌ Non') + ' | ≥ 75 % PP : ' + (condPP ? '✅ Oui' : '❌ Non') + '<br>' +
+              'CA ≤ 10 M€ : ' + (condCA ? '✅ Oui' : '❌ Non') + ' | ≥ 75 % Pers. Physiques : ' + (condPP ? '✅ Oui' : '❌ Non') + '<br>' +
               '→ Taux réduit 15 % : <strong>' + (eligReduit ? 'Applicable (' + fmtEuro(is15) + ')' : 'Non applicable') + '</strong><br>' +
               '→ Taux normal 25 % : ' + fmtEuro(is25) +
             '</p>' +
@@ -477,7 +477,7 @@ window.CE_SIMULATORS = (function () {
               '<select id="j-fin" class="input-control"><option value="lucratif">Lucrative (profit / patrimoine)</option><option value="coop">Coopérative (1 homme = 1 voix)</option></select>' +
             '</div>' +
             '<div class="input-group"><label>Statut social / flexibilité</label>' +
-              '<select id="j-soc" class="input-control"><option value="simple">Simple / faibles charges / micro</option><option value="tns">TNS / cadre légal sécurisé</option><option value="assim">Assimilé salarié / grande liberté statuts</option></select>' +
+              '<select id="j-soc" class="input-control"><option value="simple">Simple / faibles charges / micro</option><option value="tns">TNS (Travailleur Non Salarié) / cadre légal sécurisé</option><option value="assim">Assimilé salarié / grande liberté statuts</option></select>' +
             '</div>' +
             '<div class="input-group"><label>Bourse / Appel public à l\'épargne</label>' +
               '<select id="j-ape" class="input-control"><option value="non">Non (PME / startup fermée)</option><option value="oui">Oui (besoin ≥ 37 000 € capital)</option></select>' +
@@ -530,7 +530,7 @@ window.CE_SIMULATORS = (function () {
           expl = "Attention : le micro-entrepreneur reste une <strong>EI</strong> (personne physique). Pas de déduction des charges réelles (abattement forfaitaire 71% / 50% / 34%).";
         } else if (soc === "tns") {
           rec = "EURL (ou EI au réel si pas de besoin de société)";
-          expl = "EURL = personne morale (1 associé, responsabilité limitée aux apports, gérant associé unique TNS, IR de base avec option IS).";
+          expl = "EURL = personne morale (1 associé, responsabilité limitée aux apports, gérant associé unique = TNS [Travailleur Non Salarié], IR de base avec option IS).";
         } else {
           rec = "SASU";
           expl = "SASU = personne morale (1 associé, président assimilé salarié, souplesse statutaire, IS par défaut).";
@@ -541,7 +541,7 @@ window.CE_SIMULATORS = (function () {
           expl = "Seule forme permettant l'appel public à l'épargne (bourse). Exige un <strong>capital minimum de 37 000 €</strong>.";
         } else if (soc === "tns") {
           rec = "SARL";
-          expl = "2 à 100 associés, fonctionnement très encadré par la loi (rassurant), gérant majoritaire = TNS, cession de parts soumise à agrément.";
+          expl = "2 à 100 associés, fonctionnement très encadré par la loi (rassurant), gérant majoritaire = TNS (Travailleur Non Salarié), cession de parts soumise à agrément.";
         } else {
           rec = "SAS (Société par Actions Simplifiée)";
           expl = "≥ 2 associés, <strong>grande liberté statutaire</strong>, président assimilé salarié, actions librement cessibles (sauf clause statutaire), adaptée aux levées de fonds.";

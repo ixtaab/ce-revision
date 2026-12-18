@@ -641,6 +641,114 @@
     }
   }
 
+  // ======================== GLOSSAIRE & TOOLTIPS ACRONYMES ========================
+  var ACRONYM_GLOSSARY = [
+    ["VNC", "Valeur Nette Comptable = Valeur brute d'achat − Cumul des amortissements"],
+    ["VP", "Valeur du Patrimoine = Biens (en VNC) + Créances + Disponibilités − Dettes (= Capitaux propres)"],
+    ["CR", "Compte de Résultat = Produits − Charges sur l'exercice (film de l'activité)"],
+    ["CA", "Chiffre d'Affaires = Total des ventes HT facturées sur la période"],
+    ["CI", "Consommations Intermédiaires = Biens & services achetés à des tiers non financiers et détruits/transformés dans la production"],
+    ["VA", "Valeur Ajoutée = Chiffre d'affaires (ou Production) − Consommations Intermédiaires"],
+    ["HT", "Hors Taxes (montant avant application de la TVA, utilisé au Compte de Résultat)"],
+    ["TTC", "Toutes Taxes Comprises = Prix HT × (1 + taux de TVA), payé par le consommateur final"],
+    ["TVA", "Taxe sur la Valeur Ajoutée (impôt indirect sur la consommation, neutre pour l'entreprise)"],
+    ["IS", "Impôt sur les Sociétés (25 % normal ; 15 % jusqu'à 42 500 € si CA ≤ 10 M€ et ≥ 75 % détenu par des personnes physiques)"],
+    ["IR", "Impôt sur le Revenu (barème progressif par tranches et quotient familial)"],
+    ["IRPP", "Impôt sur le Revenu des Personnes Physiques"],
+    ["PP", "Personne Physique (individu, être humain, par opposition à une personne morale/société)"],
+    ["PM", "Personne Morale (entité juridique distincte : société, association, coopérative)"],
+    ["RAN", "Report à Nouveau (bénéfices non encore affectés ou pertes antérieures reportables)"],
+    ["TNS", "Travailleur Non Salarié (EI, gérant d'EURL, gérant majoritaire de SARL : cotisations moindres, pas d'AT de base ni chômage)"],
+    ["ABS", "Abus de Biens Sociaux (utilisation personnelle des fonds/biens d'une société : engage la responsabilité du dirigeant)"],
+    ["BIC", "Bénéfices Industriels et Commerciaux (catégorie fiscale commerce/artisanat ; micro : abattement 71 % vente ou 50 % services)"],
+    ["BNC", "Bénéfices Non Commerciaux (professions libérales ; micro : abattement 34 %)"],
+    ["MDD", "Marques de Distributeurs (produits fabriqués en sous-traitance pour les grandes enseignes comme Leclerc, Carrefour)"],
+    ["ESS", "Économie Sociale et Solidaire (coopératives, mutuelles, associations : utilité sociale et gestion démocratique)"],
+    ["AG", "Assemblée Générale (réunion des associés/coopérateurs pour voter l'affectation du résultat et les décisions clés)"],
+    ["EI", "Entreprise Individuelle (personne physique exerçant en nom propre, sans créer de société distincte)"],
+    ["EURL", "Entreprise Unipersonnelle à Responsabilité Limitée (SARL à 1 seul associé ; gérant associé unique = TNS)"],
+    ["SASU", "Société par Actions Simplifiée Unipersonnelle (SAS à 1 seul associé ; président = assimilé salarié)"],
+    ["SARL", "Société à Responsabilité Limitée (2 à 100 associés, encadrement légal strict)"],
+    ["SAS", "Société par Actions Simplifiée (≥ 2 associés, grande liberté statutaire, président = assimilé salarié)"],
+    ["SA", "Société Anonyme (capital minimum 37 000 €, seule forme permettant la cotation en bourse)"],
+    ["SCOP", "Société Coopérative et Participative (salariés associés majoritaires, gouvernance 1 homme = 1 voix)"],
+    ["TPE", "Très Petite Entreprise (< 10 salariés selon l'INSEE ; appelée aussi micro-entreprise statistique)"],
+    ["PME", "Petite et Moyenne Entreprise (10 à 249 salariés selon l'INSEE)"],
+    ["ETI", "Entreprise de Taille Intermédiaire (250 à 4 999 salariés selon l'INSEE)"],
+    ["GE", "Grande Entreprise (≥ 5 000 salariés selon l'INSEE)"],
+    ["CPP", "Concurrence Pure et Parfaite (modèle théorique à 5 conditions : atomicité, homogénéité, fluidité, transparence, mobilité)"],
+    ["PIB", "Produit Intérieur Brut (somme des valeurs ajoutées créées sur le territoire national sur 1 an)"],
+    ["IPC", "Indice des Prix à la Consommation (mesure officielle de l'inflation par l'INSEE)"],
+    ["BIT", "Bureau International du Travail (critères officiels du chômeur : sans emploi, disponible, en recherche active)"],
+    ["SNF", "Sociétés Non Financières (entreprises produisant des biens et services marchands non financiers)"],
+    ["SF", "Sociétés Financières (banques, assurances : intermédiation financière et création monétaire via le crédit)"],
+    ["APU", "Administrations Publiques (État, collectivités, Sécurité sociale : services non marchands et redistribution)"],
+    ["ISBLSM", "Institutions Sans But Lucratif au Service des Ménages (associations, syndicats, ONG)"],
+    ["RDM", "Reste du Monde (secteur regroupant les échanges internationaux : exportations X et importations M)"]
+  ];
+
+  var ACRONYM_MAP = {};
+  ACRONYM_GLOSSARY.forEach(function (pair) { ACRONYM_MAP[pair[0]] = pair[1]; });
+  var ACRONYM_REGEX = new RegExp("\\b(" + ACRONYM_GLOSSARY.map(function (p) { return p[0]; }).join("|") + ")\\b", "g");
+  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, INPUT: 1, SELECT: 1, TEXTAREA: 1, OPTION: 1, ABBR: 1, BUTTON: 1, SVG: 1, TEXT: 1, TSPAN: 1, H1: 1, H2: 1 };
+
+  function annotateAcronyms(container) {
+    if (!container || typeof document.createTreeWalker !== "function") return;
+    var walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
+    var nodes = [];
+    var n;
+    while ((n = walker.nextNode())) {
+      if (!n.nodeValue || !ACRONYM_REGEX.test(n.nodeValue)) {
+        ACRONYM_REGEX.lastIndex = 0;
+        continue;
+      }
+      ACRONYM_REGEX.lastIndex = 0;
+      var p = n.parentNode;
+      var skip = false;
+      while (p && p !== container) {
+        if (SKIP_TAGS[String(p.nodeName).toUpperCase()]) { skip = true; break; }
+        p = p.parentNode;
+      }
+      if (!skip) nodes.push(n);
+    }
+    nodes.forEach(function (textNode) {
+      var text = textNode.nodeValue;
+      var frag = document.createDocumentFragment();
+      var lastIdx = 0;
+      var m;
+      ACRONYM_REGEX.lastIndex = 0;
+      while ((m = ACRONYM_REGEX.exec(text)) !== null) {
+        if (m.index > lastIdx) {
+          frag.appendChild(document.createTextNode(text.slice(lastIdx, m.index)));
+        }
+        var abbr = document.createElement("abbr");
+        abbr.title = ACRONYM_MAP[m[1]];
+        abbr.textContent = m[1];
+        frag.appendChild(abbr);
+        lastIdx = ACRONYM_REGEX.lastIndex;
+      }
+      if (lastIdx < text.length) {
+        frag.appendChild(document.createTextNode(text.slice(lastIdx)));
+      }
+      if (textNode.parentNode) textNode.parentNode.replaceChild(frag, textNode);
+    });
+  }
+
+  function renderGlossaryModal() {
+    var body = document.getElementById("glossary-body");
+    if (!body) return;
+    body.innerHTML =
+      '<p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:12px;">Astuce : partout sur le site, survole ou touche un sigle souligné en pointillés (ex. <abbr title="Valeur Nette Comptable = Valeur brute − Amortissements">VNC</abbr>) pour voir sa définition instantanément.</p>' +
+      '<div class="table-wrap"><table class="data-table">' +
+        '<thead><tr><th>Sigle</th><th>Signification complète &amp; formule</th></tr></thead>' +
+        '<tbody>' +
+          ACRONYM_GLOSSARY.map(function (p) {
+            return '<tr><td><code>' + p[0] + '</code></td><td>' + p[1] + '</td></tr>';
+          }).join("") +
+        '</tbody>' +
+      '</table></div>';
+  }
+
   // ======================== MAIN RENDER & EVENTS ========================
   function renderMain() {
     var main = document.getElementById("main-content");
@@ -657,6 +765,39 @@
     applyTheme();
     updateSidebarProgress();
     renderGlobalTimer();
+    renderGlossaryModal();
+
+    var mainEl = document.getElementById("main-content");
+    var isAnnotating = false;
+    var mainObserver = new MutationObserver(function () {
+      if (isAnnotating) return;
+      isAnnotating = true;
+      mainObserver.disconnect();
+      try {
+        annotateAcronyms(mainEl);
+      } finally {
+        isAnnotating = false;
+        mainObserver.observe(mainEl, { childList: true, subtree: true });
+      }
+    });
+    mainObserver.observe(mainEl, { childList: true, subtree: true });
+
+    var gModal = document.getElementById("glossary-modal");
+    document.getElementById("glossary-btn").addEventListener("click", function () {
+      closeMobileMenu();
+      gModal.classList.remove("hidden");
+    });
+    document.getElementById("glossary-close").addEventListener("click", function () {
+      gModal.classList.add("hidden");
+    });
+    gModal.addEventListener("click", function (e) {
+      if (e.target === gModal) gModal.classList.add("hidden");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !gModal.classList.contains("hidden")) {
+        gModal.classList.add("hidden");
+      }
+    });
 
     document.querySelectorAll(".nav-item").forEach(function (b) {
       b.addEventListener("click", function () { navigate(b.dataset.view); });

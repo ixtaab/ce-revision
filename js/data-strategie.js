@@ -33,7 +33,7 @@ window.CE_STRATEGIE = {
         "Personne physique vs morale, EI, Micro-entrepreneur (régime simplifié + salarié déguisé / lien de subordination).",
         "EURL, SASU, SARL, SA (37 000 €), SAS, SCOP & coopératives agricoles (1 homme = 1 voix, ristourne).",
         "Défaillances : cessation de paiement, redressement judiciaire, liquidation judiciaire, abus de biens sociaux.",
-        "Fiscalité : IR (quotient familial + tranches), micro (71%/50%/34% + versement libératoire), IS (15 % jusqu'à 42 500 € sous conditions / 25 %, pertes reportables), mécanisme général TVA, TNS vs assimilé salarié."
+        "Fiscalité : IR (quotient familial + tranches), micro (71%/50%/34% + versement libératoire), IS (15 % jusqu'à 42 500 € sous conditions / 25 %, pertes reportables), mécanisme général TVA, Travailleur Non Salarié (TNS) vs assimilé salarié."
       ],
       excludedItems: [
         "SNC, Société à mission, Associations, EPIC, GIE.",
@@ -47,9 +47,9 @@ window.CE_STRATEGIE = {
       weight: "100 % de la note CC2",
       includedItems: [
         "Valeur ajoutée (VA = CA − CI, partage entre 5 acteurs, différence VA vs Résultat, VA client / valeur perçue).",
-        "Marché & concurrence : prix/quantité d'équilibre, preneur vs faiseur de prix, chocs O/D, 5 conditions CPP (Walras).",
+        "Marché & concurrence : prix/quantité d'équilibre, preneur vs faiseur de prix, chocs Offre/Demande, 5 conditions Concurrence Pure et Parfaite (CPP — Walras).",
         "Défaillances de marché (asymétrie, externalités, biens collectifs), monopole, oligopole, cartel/entente, Stackelberg.",
-        "Circuit économique : 6 secteurs institutionnels, PIB réel & limites, inflation/désinflation/déflation, pouvoir d'achat, chômage BIT, balance commerciale, Carré magique de Kaldor."
+        "Circuit économique : 6 secteurs institutionnels, PIB réel & limites, inflation/désinflation/déflation, pouvoir d'achat, chômage BIT (Bureau International du Travail), balance commerciale, Carré magique de Kaldor."
       ],
       excludedItems: [
         "Valeur ajoutée d'une filière (pas au programme 2025-2026).",
@@ -67,7 +67,7 @@ window.CE_STRATEGIE = {
       goal: "Sécuriser l'exercice chiffré complet (VP, Bilan, Tableau de trésorerie, Compte de résultat, Amortissement, Image fidèle).",
       tasks: [
         { id: "t1", title: "Lire Fiche 1 : Introduction & Typologies (10 min)", meta: "Piège classique : type d'entreprise ≠ statut juridique.", view: "cours", param: "fiche-1" },
-        { id: "t2", title: "Maîtriser Fiche 2 : Compta, VP, Bilan, CR, Trésorerie (25 min)", meta: "Formules + les 5 écarts Résultat vs Trésorerie.", view: "cours", param: "fiche-2" },
+        { id: "t2", title: "Maîtriser Fiche 2 : Compta, VP, Bilan, Compte de Résultat, Trésorerie (25 min)", meta: "Formules + les 5 écarts Résultat vs Trésorerie.", view: "cours", param: "fiche-2" },
         { id: "t3", title: "Manipuler Labo 1 : Simulateur Annale 2022-2023 (10 min)", meta: "Tester l'effet d'un crédit client/fournisseur et d'un emprunt.", view: "simulateurs", param: "sim-1" },
         { id: "t4", title: "Refaire Annales CC1 2022-2023 (P1) et 2024-2025 (15 min)", meta: "Vérifier calcul VP fin, amortissement et question 'image juste et fidèle'.", view: "annales", param: "cc1-2022-p1" }
       ]
@@ -80,7 +80,7 @@ window.CE_STRATEGIE = {
       goal: "Savoir argumenter un choix de statut (SARL/SAS/EI/SCOP), calculer IR/IS sans piège et traiter le cas auto-entrepreneur / Scop-Ti.",
       tasks: [
         { id: "t5", title: "Lire Fiche 3 : Formes juridiques, Salarié déguisé & SCOP (15 min)", meta: "Ne retenir que les statuts au programme.", view: "cours", param: "fiche-3" },
-        { id: "t6", title: "Lire Fiche 4 : Défaillances, Fiscalité IR/IS/TVA & Protection sociale (15 min)", meta: "Retenir les seuils IS (15% ≤ 42 500 € si CA ≤ 10 M€ & ≥ 75 % PP) et cessation de paiement.", view: "cours", param: "fiche-4" },
+        { id: "t6", title: "Lire Fiche 4 : Défaillances, Fiscalité IR/IS/TVA & Protection sociale (15 min)", meta: "Retenir les seuils IS (15% ≤ 42 500 € si CA ≤ 10 M€ & ≥ 75 % personnes physiques) et cessation de paiement.", view: "cours", param: "fiche-4" },
         { id: "t7", title: "Tester Labo 2 (Onglet Fiscalité) sur 50 000 € & 7 000 € (10 min)", meta: "Comprendre pourquoi l'IR bat l'IS sur les petits bénéfices.", view: "simulateurs", param: "sim-2" },
         { id: "t8", title: "Étudier Annales CC1 2022-2023 (P2) & Cas Scop-Ti / Coop agricole (20 min)", meta: "Modèles de réponses argumentées type Marie Catalo.", view: "annales", param: "scop-ti" }
       ]
